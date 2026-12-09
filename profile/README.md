@@ -65,7 +65,7 @@ flowchart TB
   end
   subgraph py["Python (pyglacier)"]
     direction TB
-    CORE["pyjetscape_core<br/>bindings"] --> JS["pyglacier package<br/>Pythonic layer"]
+    CORE["pyglacier core<br/>C++ bindings"] --> JS["pyglacier package<br/>Pythonic layer"]
     JS --> MOD["your Python modules<br/>PyFNOHydro (PyTorch, glacier-contrib)"]
   end
   engine --> CORE
